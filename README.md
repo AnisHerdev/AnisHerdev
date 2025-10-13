@@ -13,6 +13,7 @@
 ### 📫 How to reach me
 - <a href="https://www.linkedin.com/in/herdev-anish-1678452a9/" target="_blank">LinkedIn</a>
 
+- <a href="https://herdevanish-cv.tiiny.site" target="_blank">Resume</a>
 ---
 
 <!--
