@@ -1,48 +1,65 @@
-<svg width="440" height="206" viewBox="0 0 440 206" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Contribution Streak Stats">
+<svg width="440" height="226" viewBox="0 0 440 226" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Contribution Streak Stats">
   <defs>
-    <linearGradient id="ring-dark" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#7aa2f7" />
-      <stop offset="100%" stop-color="#7dcfff" />
+    <linearGradient id="bg-streak-dark" x1="0" y1="0" x2="440" y2="226" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#161d2e" />
+      <stop offset="100%" stop-color="#0c1019" />
     </linearGradient>
+    <linearGradient id="spec-streak-dark" x1="0" y1="0" x2="440" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="ring-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#60a5fa" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <radialGradient id="k-orb-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0" />
+    </radialGradient>
     <clipPath id="clip-streak-dark">
-      <rect x="0.5" y="0.5" width="439" height="205" rx="12" />
+      <rect x="0.5" y="0.5" width="439" height="225" rx="22" />
     </clipPath>
   </defs>
   <g clip-path="url(#clip-streak-dark)">
-    <rect x="0.5" y="0.5" width="439" height="205" rx="12" fill="#131824" />
-    <rect x="0" y="0" width="440" height="38" fill="#1a2234" />
-    <line x1="0" y1="38" x2="440" y2="38" stroke="#2a3852" stroke-width="1" />
+    <rect x="0.5" y="0.5" width="439" height="225" rx="22" fill="url(#bg-streak-dark)" />
+    <ellipse cx="220" cy="116" rx="165" ry="120" fill="url(#k-orb-dark)" />
+    <line x1="26" y1="1" x2="414" y2="1" stroke="url(#spec-streak-dark)" stroke-width="1.2" />
 
-    <text x="24" y="23.5" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.2" font-weight="600" fill="#7dcfff">// <tspan fill="#e6edf3">contribution.streak</tspan></text>
-    <circle cx="364" cy="19" r="3.3" fill="#73daca">
-      <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite" />
+    <text x="26" y="34" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#f1f5f9">Streak</text>
+
+    <!-- Status pill -->
+    <rect x="350" y="17" width="64" height="22" rx="11" fill="#131c2e" stroke="#2a3b59" stroke-width="1" />
+    <circle cx="364" cy="28" r="3.2" fill="#34d399">
+      <animate attributeName="opacity" values="1;0.38;1" dur="3.0s" repeatCount="indefinite" />
     </circle>
-    <text x="373" y="23" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#73daca">active</text>
+    <text x="373" y="31.5" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#34d399">active</text>
 
-    <!-- Vertical column dividers -->
-    <line x1="146" y1="60" x2="146" y2="180" stroke="#2a3852" stroke-width="1" />
-    <line x1="294" y1="60" x2="294" y2="180" stroke="#2a3852" stroke-width="1" />
+    <!-- Soft vertical separators -->
+    <line x1="142" y1="68" x2="142" y2="192" stroke="#ffffff12" stroke-width="1" />
+    <line x1="298" y1="68" x2="298" y2="192" stroke="#ffffff12" stroke-width="1" />
 
-    <!-- Left: Total Contributions -->
-    <text x="73" y="106" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#e6edf3">2,664</text>
-    <text x="73" y="130" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#7aa2f7">TOTAL</text>
-    <text x="73" y="146" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.8" fill="#6e7f9f">Aug 3, 21 – Now</text>
+    <!-- Left: Total -->
+    <text x="72" y="118" text-anchor="middle" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="-0.4" fill="#f1f5f9">2,664</text>
+    <text x="72" y="142" text-anchor="middle" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#60a5fa">Total</text>
+    <text x="72" y="159" text-anchor="middle" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#8594ad">Aug 3, 21 – Now</text>
 
-    <!-- Center: Current Streak with ring -->
-    <circle cx="220" cy="100" r="37" stroke="#1f293d" stroke-width="5.5" fill="none" />
-    <circle cx="220" cy="100" r="37" stroke="url(#ring-dark)" stroke-width="5.5" fill="none"
+    <!-- Center: Current Streak with glowing ring -->
+    <circle cx="220" cy="112" r="40" stroke="#1a2335" stroke-width="6" fill="none" />
+    <circle cx="220" cy="112" r="40" stroke="url(#ring-dark)" stroke-width="6" fill="none"
             stroke-linecap="round"
-            stroke-dasharray="232.48"
-            stroke-dashoffset="77.49"
-            transform="rotate(-90 220 100)" />
-    <text x="220" y="108" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#7dcfff">12</text>
-    <text x="220" y="156" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#7dcfff">CURRENT</text>
-    <text x="220" y="172" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" fill="#6e7f9f">Dec 16 – Dec 27, 2026</text>
+            stroke-dasharray="251.33"
+            stroke-dashoffset="83.78"
+            transform="rotate(-90 220 112)" />
+    <text x="220" y="117" text-anchor="middle" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#38bdf8">12</text>
+    <text x="220" y="133" text-anchor="middle" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#8594ad">days</text>
+    <text x="220" y="175" text-anchor="middle" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#38bdf8">Current</text>
+    <text x="220" y="192" text-anchor="middle" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.8" fill="#8594ad">Dec 16 – Dec 27, 2026</text>
 
-    <!-- Right: Longest Streak -->
-    <text x="367" y="106" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#e6edf3">18</text>
-    <text x="367" y="130" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#7aa2f7">LONGEST</text>
-    <text x="367" y="146" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" fill="#6e7f9f">Jun 28 – Jul 15, 2026</text>
+    <!-- Right: Longest -->
+    <text x="368" y="118" text-anchor="middle" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="-0.4" fill="#f1f5f9">18</text>
+    <text x="368" y="142" text-anchor="middle" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#60a5fa">Longest</text>
+    <text x="368" y="159" text-anchor="middle" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.8" fill="#8594ad">Jun 28 – Jul 15, 2026</text>
   </g>
-  <rect x="0.5" y="0.5" width="439" height="205" rx="12" stroke="#2a3852" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="439" height="225" rx="22" stroke="#ffffff16" stroke-width="1" />
 </svg>

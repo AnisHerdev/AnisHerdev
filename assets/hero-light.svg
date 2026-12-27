@@ -1,64 +1,70 @@
-<svg width="900" height="176" viewBox="0 0 900 176" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="S A Herdev Anish - Software Developer">
+<svg width="900" height="214" viewBox="0 0 900 214" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hi, I am S A Herdev Anish — Software Developer">
   <defs>
-    <linearGradient id="accent-bar-light" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#2563eb" />
-      <stop offset="55%" stop-color="#0284c7" />
-      <stop offset="100%" stop-color="#0d9488" stop-opacity="0.3" />
+    <linearGradient id="bg-hero-light" x1="0" y1="0" x2="900" y2="214" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f1f5fb" />
     </linearGradient>
-    <linearGradient id="glow-light" x1="620" y1="0" x2="900" y2="176" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.0" />
-      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.09" />
+    <linearGradient id="name-grad-light" x1="48" y1="115" x2="540" y2="115" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#0284c7" />
     </linearGradient>
-    <pattern id="dots-light" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#cbd5e1" opacity="0.55" />
-    </pattern>
+    <linearGradient id="spec-hero-light" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="orb1-light" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb2-light" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb3-light" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0" />
+    </radialGradient>
     <clipPath id="clip-hero-light">
-      <rect x="0.5" y="0.5" width="899" height="175" rx="14" />
+      <rect x="0.5" y="0.5" width="899" height="213" rx="24" />
     </clipPath>
   </defs>
 
   <g clip-path="url(#clip-hero-light)">
-    <rect x="0.5" y="0.5" width="899" height="175" rx="14" fill="#f6f8fb" />
-    <rect x="0" y="0" width="900" height="176" fill="url(#dots-light)" opacity="0.45" />
-    <rect x="0" y="0" width="900" height="176" fill="url(#glow-light)" />
+    <rect x="0.5" y="0.5" width="899" height="213" rx="24" fill="url(#bg-hero-light)" />
 
-    <!-- Top accent hairline -->
-    <rect x="0" y="0" width="900" height="3" fill="url(#accent-bar-light)" />
+    <!-- Soft ambient orbs inspired by the portfolio -->
+    <ellipse cx="145" cy="18" rx="300" ry="190" fill="url(#orb1-light)" />
+    <ellipse cx="785" cy="192" rx="310" ry="200" fill="url(#orb2-light)" />
+    <ellipse cx="520" cy="40" rx="220" ry="140" fill="url(#orb3-light)" />
 
-    <!-- Subtle terminal top chrome -->
-    <rect x="0" y="3" width="900" height="32" fill="#edf2f9" opacity="0.72" />
-    <line x1="0" y1="35" x2="900" y2="35" stroke="#cbd5e1" stroke-width="1" />
-    <circle cx="24" cy="19" r="5" fill="#94a3b8" />
-    <circle cx="42" cy="19" r="5" fill="#64748b" />
-    <circle cx="60" cy="19" r="5" fill="#0284c7" />
-    <text x="82" y="23" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#64748b">~/anisherdev</text>
-
-    <!-- Status pill on top right -->
-    <rect x="742" y="9" width="136" height="20" rx="10" fill="#e0f2fe" stroke="#bae6fd" stroke-width="1" />
-    <circle cx="755" cy="19" r="3.5" fill="#0d9488">
-      <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite" />
-    </circle>
-    <text x="765" y="22.8" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#0284c7">status: building</text>
-
-    <!-- Subtle right-side geometric motif -->
-    <g opacity="0.22" stroke="#0284c7" stroke-width="1.3" fill="none">
-      <path d="M775 76 L755 104 L775 132" stroke-linecap="round" stroke-linejoin="round" />
-      <path d="M838 76 L858 104 L838 132" stroke-linecap="round" stroke-linejoin="round" />
-      <line x1="816" y1="70" x2="797" y2="138" stroke="#2563eb" stroke-linecap="round" />
+    <!-- Subtle decorative orbital rings on right -->
+    <g opacity="0.16" fill="none" stroke="#0284c7" stroke-width="1">
+      <circle cx="772" cy="107" r="68" />
+      <circle cx="772" cy="107" r="102" stroke="#2563eb" />
+      <circle cx="772" cy="107" r="136" stroke-dasharray="3 6" />
     </g>
-    <circle cx="726" cy="78" r="2.2" fill="#2563eb" opacity="0.35" />
-    <circle cx="872" cy="142" r="2.5" fill="#0284c7" opacity="0.35" />
-    <circle cx="710" cy="134" r="1.8" fill="#0d9488" opacity="0.35" />
+    <circle cx="716" cy="68" r="3" fill="#0284c7" opacity="0.45" />
+    <circle cx="842" cy="148" r="2.5" fill="#2563eb" opacity="0.5" />
+    <circle cx="792" cy="42" r="2.2" fill="#0d9488" opacity="0.5" />
 
-    <!-- Prompt line -->
-    <text x="36" y="72" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#0284c7">$ <tspan fill="#2563eb">whoami</tspan></text>
+    <!-- Top frosted specular hairline -->
+    <line x1="28" y1="1" x2="872" y2="1" stroke="url(#spec-hero-light)" stroke-width="1.2" />
 
-    <!-- Name + blinking cursor -->
-    <text x="36" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.8" fill="#1a202c">S A Herdev Anish<tspan dx="6" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="30" font-weight="300" fill="#0284c7">_<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="1.15s" repeatCount="indefinite" /></tspan></text>
+    <!-- Soft location/status pill -->
+    <rect x="48" y="34" width="164" height="26" rx="13" fill="#e0f2fe" stroke="#bae6fd" stroke-width="1" />
+    <circle cx="64" cy="47" r="3.8" fill="#0d9488">
+      <animate attributeName="opacity" values="1;0.38;1" dur="3.0s" repeatCount="indefinite" />
+    </circle>
+    <text x="76" y="51" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#334155">Bengaluru, India</text>
 
-    <!-- Subtitle & mission -->
-    <text x="36" y="146" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="13.5" fill="#475569"><tspan fill="#0284c7" font-weight="600">Software Developer</tspan>  <tspan fill="#64748b">//</tspan>  Engineering solutions that make life easy for everyone.</text>
+    <!-- Warm display heading -->
+    <text x="48" y="114" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-1.0" fill="#334155">Hi, I&#8217;m <tspan fill="url(#name-grad-light)">S A Herdev Anish</tspan></text>
+
+    <!-- Subtitle -->
+    <text x="48" y="148" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#0284c7">Software Developer</text>
+    <text x="48" y="176" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155">Passionate about engineering solutions that make life easy for everyone.</text>
   </g>
 
-  <rect x="0.5" y="0.5" width="899" height="175" rx="14" stroke="#cbd5e1" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="899" height="213" rx="24" stroke="#0f172a14" stroke-width="1" />
 </svg>

@@ -1,22 +1,42 @@
-<svg width="440" height="206" viewBox="0 0 440 206" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub Stats">
+<svg width="440" height="226" viewBox="0 0 440 226" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub Activity Stats">
   <defs>
+    <linearGradient id="bg-stats-dark" x1="0" y1="0" x2="440" y2="226" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#161d2e" />
+      <stop offset="100%" stop-color="#0c1019" />
+    </linearGradient>
+    <linearGradient id="spec-stats-dark" x1="0" y1="0" x2="440" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="sorb-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0" />
+    </radialGradient>
     <clipPath id="clip-stats-dark">
-      <rect x="0.5" y="0.5" width="439" height="205" rx="12" />
+      <rect x="0.5" y="0.5" width="439" height="225" rx="22" />
     </clipPath>
   </defs>
   <g clip-path="url(#clip-stats-dark)">
-    <rect x="0.5" y="0.5" width="439" height="205" rx="12" fill="#131824" />
-    <rect x="0" y="0" width="440" height="38" fill="#1a2234" />
-    <line x1="0" y1="38" x2="440" y2="38" stroke="#2a3852" stroke-width="1" />
+    <rect x="0.5" y="0.5" width="439" height="225" rx="22" fill="url(#bg-stats-dark)" />
+    <ellipse cx="90" cy="20" rx="210" ry="130" fill="url(#sorb-dark)" />
+    <line x1="26" y1="1" x2="414" y2="1" stroke="url(#spec-stats-dark)" stroke-width="1.2" />
 
-    <text x="24" y="23.5" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.2" font-weight="600" fill="#7dcfff">// <tspan fill="#e6edf3">github.stats</tspan></text>
-    <text x="416" y="23.5" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#6e7f9f">2021 – 2026</text>
+    <text x="26" y="34" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#f1f5f9">Activity</text>
+    <text x="414" y="33" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#8594ad">2021 – 2026</text>
 
-  <g transform="translate(24, 63) scale(0.58)"><path d="M3 12h4l3-7 4 14 3-7h4" fill="none" stroke="#7dcfff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /></g>  <text x="46" y="74" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#9aa5ce">Contributions (12m)</text>  <text x="416" y="74" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.8" font-weight="600" fill="#e6edf3">2,200</text>
-  <g transform="translate(24, 91) scale(0.58)"><path d="M4 17l5-5 4 4 7-8" fill="none" stroke="#7aa2f7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /></g>  <text x="46" y="102" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#9aa5ce">Contributions (All-Time)</text>  <text x="416" y="102" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.8" font-weight="600" fill="#e6edf3">2,664</text>
-  <g transform="translate(24, 119) scale(0.58)"><path d="M12 8v8m0-8a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm0 8a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" fill="none" stroke="#7dcfff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /></g>  <text x="46" y="130" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#9aa5ce">Total Commits</text>  <text x="416" y="130" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.8" font-weight="600" fill="#e6edf3">2,560</text>
-  <g transform="translate(24, 147) scale(0.58)"><path d="M6 3v12m0 0a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm12-6v6m0-6a3 3 0 1 0-3-3m3 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" fill="none" stroke="#7aa2f7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /></g>  <text x="46" y="158" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#9aa5ce">Pull Requests / Issues</text>  <text x="416" y="158" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.8" font-weight="600" fill="#e6edf3">17  /  3</text>
-  <g transform="translate(24, 175) scale(0.58)"><path d="M12 3l2.7 5.5 6.1.9-4.4 4.3 1 6-5.4-2.8-5.4 2.8 1-6L3.2 9.4l6.1-.9L12 3z" fill="none" stroke="#73daca" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /></g>  <text x="46" y="186" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#9aa5ce">Public Repos / Stars</text>  <text x="416" y="186" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.8" font-weight="600" fill="#e6edf3">62  /  3</text>
+    <!-- Two hero glass wells -->
+    <rect x="26" y="50" width="188" height="72" rx="14" fill="#141b2b" stroke="#ffffff14" stroke-width="1" />
+    <text x="42" y="84" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="-0.5" fill="#38bdf8">2,200</text>
+    <text x="42" y="106" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8594ad">Past 12 months</text>
+
+    <rect x="226" y="50" width="188" height="72" rx="14" fill="#141b2b" stroke="#ffffff14" stroke-width="1" />
+    <text x="242" y="84" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="-0.5" fill="#f1f5f9">2,664</text>
+    <text x="242" y="106" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8594ad">All-time contributions</text>
+
+    <g transform="translate(26, 141) scale(0.58)"><path d="M12 8v8m0-8a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm0 8a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /></g>    <text x="48" y="152" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" fill="#cbd5e1">Total Commits</text>    <text x="414" y="152" text-anchor="end" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2" font-weight="600" fill="#f1f5f9">2,560</text>
+    <g transform="translate(26, 168) scale(0.58)"><path d="M6 3v12m0 0a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm12-6v6m0-6a3 3 0 1 0-3-3m3 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" fill="none" stroke="#60a5fa" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /></g>    <text x="48" y="179" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" fill="#cbd5e1">Pull Requests / Issues</text>    <text x="414" y="179" text-anchor="end" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2" font-weight="600" fill="#f1f5f9">17  /  3</text>
+    <g transform="translate(26, 195) scale(0.58)"><path d="M12 3l2.7 5.5 6.1.9-4.4 4.3 1 6-5.4-2.8-5.4 2.8 1-6L3.2 9.4l6.1-.9L12 3z" fill="none" stroke="#34d399" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /></g>    <text x="48" y="206" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" fill="#cbd5e1">Public Repos / Stars</text>    <text x="414" y="206" text-anchor="end" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2" font-weight="600" fill="#f1f5f9">62  /  3</text>
   </g>
-  <rect x="0.5" y="0.5" width="439" height="205" rx="12" stroke="#2a3852" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="439" height="225" rx="22" stroke="#ffffff16" stroke-width="1" />
 </svg>
