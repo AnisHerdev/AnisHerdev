@@ -1,55 +1,53 @@
-<svg width="900" height="186" viewBox="0 0 900 186" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Top Languages">
+<svg width="900" height="176" viewBox="0 0 900 176" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Top Languages">
   <defs>
-    <linearGradient id="bg-lang-dark" x1="0" y1="0" x2="900" y2="186" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#161d2e" />
-      <stop offset="100%" stop-color="#0c1019" />
+    <linearGradient id="bg-lang-dark" x1="0" y1="0" x2="900" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141a29" />
+      <stop offset="100%" stop-color="#0b0e16" />
     </linearGradient>
     <linearGradient id="spec-lang-dark" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
-      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.18" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.14" />
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
     </linearGradient>
     <radialGradient id="lorb-dark" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.14" />
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.12" />
       <stop offset="100%" stop-color="#22d3ee" stop-opacity="0" />
     </radialGradient>
     <clipPath id="clip-lang-dark">
-      <rect x="0.5" y="0.5" width="899" height="185" rx="22" />
+      <rect x="0.5" y="0.5" width="899" height="175" rx="22" />
     </clipPath>
     <clipPath id="clip-bar-dark">
-      <rect x="32" y="60" width="836" height="14" rx="7" />
+      <rect x="30" y="58" width="840" height="12" rx="6" />
     </clipPath>
   </defs>
   <g clip-path="url(#clip-lang-dark)">
-    <rect x="0.5" y="0.5" width="899" height="185" rx="22" fill="url(#bg-lang-dark)" />
-    <ellipse cx="450" cy="60" rx="340" ry="110" fill="url(#lorb-dark)" />
+    <rect x="0.5" y="0.5" width="899" height="175" rx="22" fill="url(#bg-lang-dark)" />
+    <ellipse cx="450" cy="58" rx="340" ry="105" fill="url(#lorb-dark)" />
     <line x1="28" y1="1" x2="872" y2="1" stroke="url(#spec-lang-dark)" stroke-width="1.2" />
 
-    <text x="32" y="36" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#f1f5f9">Languages</text>
-    <text x="868" y="35" text-anchor="end" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8594ad">8.9 MB across public repos</text>
+    <text x="30" y="36" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#f1f5f9">Languages</text>
+    <text x="870" y="35" text-anchor="end" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8a99b2">8.9 MB across public repos</text>
 
-    <!-- Soft stacked progress pill -->
-    <rect x="32" y="60" width="836" height="14" rx="7" fill="#1a2335" />
+    <rect x="30" y="58" width="840" height="12" rx="6" fill="#1a2335" />
     <g clip-path="url(#clip-bar-dark)">
-    <rect x="32.00" y="60" width="209.35" height="14" fill="#38bdf8" />
-    <rect x="241.35" y="60" width="190.38" height="14" fill="#60a5fa" />
-    <rect x="431.73" y="60" width="108.42" height="14" fill="#22d3ee" />
-    <rect x="540.15" y="60" width="101.02" height="14" fill="#34d399" />
-    <rect x="641.16" y="60" width="100.91" height="14" fill="#818cf8" />
-    <rect x="742.08" y="60" width="72.38" height="14" fill="#06b6d4" />
-    <rect x="814.45" y="60" width="47.71" height="14" fill="#94a3b8" />
-    <rect x="862.16" y="60" width="5.84" height="14" fill="#475569" />
+    <rect x="30.00" y="58" width="210.35" height="12" fill="#38bdf8" />
+    <rect x="240.35" y="58" width="191.29" height="12" fill="#60a5fa" />
+    <rect x="431.64" y="58" width="108.94" height="12" fill="#22d3ee" />
+    <rect x="540.58" y="58" width="101.50" height="12" fill="#34d399" />
+    <rect x="642.08" y="58" width="101.40" height="12" fill="#818cf8" />
+    <rect x="743.47" y="58" width="72.72" height="12" fill="#06b6d4" />
+    <rect x="816.20" y="58" width="47.93" height="12" fill="#94a3b8" />
+    <rect x="864.13" y="58" width="5.87" height="12" fill="#475569" />
     </g>
 
-    <!-- Legend grid -->
-    <circle cx="37" cy="104.5" r="4.8" fill="#38bdf8" />    <text x="50" y="109" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2" font-weight="600" fill="#f1f5f9">HTML</text>    <text x="50" y="126" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" fill="#8594ad">24.8%  ·  2.2 MB</text>
-    <circle cx="246" cy="104.5" r="4.8" fill="#60a5fa" />    <text x="259" y="109" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2" font-weight="600" fill="#f1f5f9">Jupyter Notebook</text>    <text x="259" y="126" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" fill="#8594ad">22.6%  ·  2.0 MB</text>
-    <circle cx="455" cy="104.5" r="4.8" fill="#22d3ee" />    <text x="468" y="109" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2" font-weight="600" fill="#f1f5f9">Python</text>    <text x="468" y="126" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" fill="#8594ad">12.9%  ·  1.1 MB</text>
-    <circle cx="664" cy="104.5" r="4.8" fill="#34d399" />    <text x="677" y="109" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2" font-weight="600" fill="#f1f5f9">C</text>    <text x="677" y="126" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" fill="#8594ad">12.0%  ·  1.1 MB</text>
-    <circle cx="37" cy="144.5" r="4.8" fill="#818cf8" />    <text x="50" y="149" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2" font-weight="600" fill="#f1f5f9">JavaScript</text>    <text x="50" y="166" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" fill="#8594ad">12.0%  ·  1.1 MB</text>
-    <circle cx="246" cy="144.5" r="4.8" fill="#06b6d4" />    <text x="259" y="149" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2" font-weight="600" fill="#f1f5f9">TypeScript</text>    <text x="259" y="166" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" fill="#8594ad">8.6%  ·  760.0 KB</text>
-    <circle cx="455" cy="144.5" r="4.8" fill="#94a3b8" />    <text x="468" y="149" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2" font-weight="600" fill="#f1f5f9">CSS</text>    <text x="468" y="166" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" fill="#8594ad">5.7%  ·  500.9 KB</text>
-    <circle cx="664" cy="144.5" r="4.8" fill="#475569" />    <text x="677" y="149" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2" font-weight="600" fill="#f1f5f9">Dart</text>    <text x="677" y="166" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" fill="#8594ad">0.7%  ·  61.3 KB</text>
+    <circle cx="34.5" cy="99.5" r="4.5" fill="#38bdf8" />    <text x="46" y="104" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f1f5f9">HTML</text>    <text x="46" y="120" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" fill="#8a99b2">24.8%  ·  2.2 MB</text>
+    <circle cx="244.5" cy="99.5" r="4.5" fill="#60a5fa" />    <text x="256" y="104" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f1f5f9">Jupyter Notebook</text>    <text x="256" y="120" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" fill="#8a99b2">22.6%  ·  2.0 MB</text>
+    <circle cx="454.5" cy="99.5" r="4.5" fill="#22d3ee" />    <text x="466" y="104" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f1f5f9">Python</text>    <text x="466" y="120" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" fill="#8a99b2">12.9%  ·  1.1 MB</text>
+    <circle cx="664.5" cy="99.5" r="4.5" fill="#34d399" />    <text x="676" y="104" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f1f5f9">C</text>    <text x="676" y="120" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" fill="#8a99b2">12.0%  ·  1.1 MB</text>
+    <circle cx="34.5" cy="137.5" r="4.5" fill="#818cf8" />    <text x="46" y="142" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f1f5f9">JavaScript</text>    <text x="46" y="158" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" fill="#8a99b2">12.0%  ·  1.1 MB</text>
+    <circle cx="244.5" cy="137.5" r="4.5" fill="#06b6d4" />    <text x="256" y="142" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f1f5f9">TypeScript</text>    <text x="256" y="158" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" fill="#8a99b2">8.6%  ·  760.0 KB</text>
+    <circle cx="454.5" cy="137.5" r="4.5" fill="#94a3b8" />    <text x="466" y="142" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f1f5f9">CSS</text>    <text x="466" y="158" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" fill="#8a99b2">5.7%  ·  500.9 KB</text>
+    <circle cx="664.5" cy="137.5" r="4.5" fill="#475569" />    <text x="676" y="142" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f1f5f9">Dart</text>    <text x="676" y="158" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" fill="#8a99b2">0.7%  ·  61.3 KB</text>
   </g>
-  <rect x="0.5" y="0.5" width="899" height="185" rx="22" stroke="#ffffff16" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="899" height="175" rx="22" stroke="#ffffff14" stroke-width="1" />
 </svg>
