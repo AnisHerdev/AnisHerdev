@@ -30,13 +30,13 @@
 
     <rect x="30" y="58" width="840" height="12" rx="6" fill="#e2e8f0" />
     <g clip-path="url(#clip-bar-light)">
-    <rect x="30.00" y="58" width="210.35" height="12" fill="#0284c7" />
-    <rect x="240.35" y="58" width="191.29" height="12" fill="#2563eb" />
-    <rect x="431.64" y="58" width="108.94" height="12" fill="#0891b2" />
-    <rect x="540.58" y="58" width="101.50" height="12" fill="#0d9488" />
-    <rect x="642.08" y="58" width="101.40" height="12" fill="#4f46e5" />
-    <rect x="743.47" y="58" width="72.72" height="12" fill="#0e7490" />
-    <rect x="816.20" y="58" width="47.93" height="12" fill="#475569" />
+    <rect x="30.00" y="58" width="210.36" height="12" fill="#0284c7" />
+    <rect x="240.36" y="58" width="191.30" height="12" fill="#2563eb" />
+    <rect x="431.66" y="58" width="108.89" height="12" fill="#0891b2" />
+    <rect x="540.56" y="58" width="101.51" height="12" fill="#0d9488" />
+    <rect x="642.07" y="58" width="101.40" height="12" fill="#4f46e5" />
+    <rect x="743.47" y="58" width="72.73" height="12" fill="#0e7490" />
+    <rect x="816.19" y="58" width="47.94" height="12" fill="#475569" />
     <rect x="864.13" y="58" width="5.87" height="12" fill="#94a3b8" />
     </g>
 
