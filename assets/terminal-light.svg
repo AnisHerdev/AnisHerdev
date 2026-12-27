@@ -1,0 +1,33 @@
+<svg width="900" height="258" viewBox="0 0 900 258" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Terminal profile card">
+  <defs>
+    <clipPath id="clip-term-light">
+      <rect x="0.5" y="0.5" width="899" height="257" rx="12" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip-term-light)">
+    <rect x="0.5" y="0.5" width="899" height="257" rx="12" fill="#f6f8fb" />
+    <rect x="0" y="0" width="900" height="34" fill="#edf2f9" />
+    <line x1="0" y1="34" x2="900" y2="34" stroke="#cbd5e1" stroke-width="1" />
+
+    <circle cx="22" cy="17" r="4.5" fill="#94a3b8" />
+    <circle cx="38" cy="17" r="4.5" fill="#64748b" />
+    <circle cx="54" cy="17" r="4.5" fill="#0284c7" />
+    <text x="450" y="21" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#64748b">herdev@bangalore — zsh</text>
+
+    <!-- Command -->
+    <text x="34" y="64" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.8" fill="#0284c7">$ <tspan fill="#1a202c">cat</tspan> <tspan fill="#2563eb">profile.yml</tspan></text>
+
+  <text x="34" y="94" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#2563eb">role</text>  <text x="128" y="94" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#64748b">:</text>  <text x="148" y="94" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#475569">Software Developer  ·  AI/ML, Full-Stack &amp; Cross-Platform</text>
+  <text x="34" y="117" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#2563eb">mission</text>  <text x="128" y="117" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#64748b">:</text>  <text x="148" y="117" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#475569">Building practical, privacy-first tools that simplify everyday life</text>
+  <text x="34" y="140" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#2563eb">focus</text>  <text x="128" y="140" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#64748b">:</text>  <text x="148" y="140" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#475569">LLMs &amp; RAG  ·  Intelligent Systems  ·  Automation  ·  Data</text>
+  <text x="34" y="163" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#2563eb">education</text>  <text x="128" y="163" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#64748b">:</text>  <text x="148" y="163" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#475569">B.Tech (Hons.) CSE  ·  Minor in Fintech  ·  AIML  (RVU, Bangalore)</text>
+  <text x="34" y="186" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#2563eb">beyond</text>  <text x="128" y="186" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#64748b">:</text>  <text x="148" y="186" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#475569">Co-founder, Poéthra Writer's Club  —  code by day, prose by night</text>
+  <text x="34" y="209" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#2563eb">interests</text>  <text x="128" y="209" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#64748b">:</text>  <text x="148" y="209" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#475569">Clean architecture, resilient backends, and thoughtful UX</text>
+
+    <!-- Closing prompt -->
+    <text x="34" y="234" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.2" fill="#0284c7">$ <tspan fill="#64748b">open to collaborating on ambitious engineering problems</tspan><tspan dx="6" fill="#0284c7">&#9610;<animate attributeName="opacity" values="0.95;0.95;0.08;0.08" keyTimes="0;0.49;0.5;1" dur="1.15s" repeatCount="indefinite" /></tspan></text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="899" height="257" rx="12" stroke="#cbd5e1" stroke-width="1" />
+</svg>

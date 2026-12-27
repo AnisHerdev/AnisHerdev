@@ -1,0 +1,32 @@
+{
+  "type": "normal",
+  "fileName": "profile-tokyo-night.svg",
+  "backgroundColor": "#f6f8fb",
+  "foregroundColor": "#1a202c",
+  "strongColor": "#0284c7",
+  "weakColor": "#64748b",
+  "radarColor": "#2563eb",
+  "growingAnimation": true,
+  "contribColors": [
+    "#e2e8f0",
+    "#bae6fd",
+    "#7dd3fc",
+    "#0284c7",
+    "#1d4ed8"
+  ],
+  "darkMode": {
+    "type": "normal",
+    "backgroundColor": "#131824",
+    "foregroundColor": "#e6edf3",
+    "strongColor": "#7dcfff",
+    "weakColor": "#9aa5ce",
+    "radarColor": "#7aa2f7",
+    "contribColors": [
+      "#1e273a",
+      "#1a3b5c",
+      "#226491",
+      "#2ac3de",
+      "#7dcfff"
+    ]
+  }
+}

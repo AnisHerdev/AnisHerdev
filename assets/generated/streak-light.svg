@@ -1,0 +1,48 @@
+<svg width="440" height="206" viewBox="0 0 440 206" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Contribution Streak Stats">
+  <defs>
+    <linearGradient id="ring-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+    <clipPath id="clip-streak-light">
+      <rect x="0.5" y="0.5" width="439" height="205" rx="12" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip-streak-light)">
+    <rect x="0.5" y="0.5" width="439" height="205" rx="12" fill="#f6f8fb" />
+    <rect x="0" y="0" width="440" height="38" fill="#edf2f9" />
+    <line x1="0" y1="38" x2="440" y2="38" stroke="#cbd5e1" stroke-width="1" />
+
+    <text x="24" y="23.5" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.2" font-weight="600" fill="#0284c7">// <tspan fill="#1a202c">contribution.streak</tspan></text>
+    <circle cx="364" cy="19" r="3.3" fill="#0d9488">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite" />
+    </circle>
+    <text x="373" y="23" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#0d9488">active</text>
+
+    <!-- Vertical column dividers -->
+    <line x1="146" y1="60" x2="146" y2="180" stroke="#cbd5e1" stroke-width="1" />
+    <line x1="294" y1="60" x2="294" y2="180" stroke="#cbd5e1" stroke-width="1" />
+
+    <!-- Left: Total Contributions -->
+    <text x="73" y="106" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#1a202c">2,663</text>
+    <text x="73" y="130" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#2563eb">TOTAL</text>
+    <text x="73" y="146" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.8" fill="#64748b">Aug 3, 21 – Now</text>
+
+    <!-- Center: Current Streak with ring -->
+    <circle cx="220" cy="100" r="37" stroke="#dce4f0" stroke-width="5.5" fill="none" />
+    <circle cx="220" cy="100" r="37" stroke="url(#ring-light)" stroke-width="5.5" fill="none"
+            stroke-linecap="round"
+            stroke-dasharray="232.48"
+            stroke-dashoffset="77.49"
+            transform="rotate(-90 220 100)" />
+    <text x="220" y="108" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#0284c7">12</text>
+    <text x="220" y="156" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#0284c7">CURRENT</text>
+    <text x="220" y="172" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" fill="#64748b">Dec 16 – Dec 27, 2026</text>
+
+    <!-- Right: Longest Streak -->
+    <text x="367" y="106" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#1a202c">18</text>
+    <text x="367" y="130" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#2563eb">LONGEST</text>
+    <text x="367" y="146" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" fill="#64748b">Jun 28 – Jul 15, 2026</text>
+  </g>
+  <rect x="0.5" y="0.5" width="439" height="205" rx="12" stroke="#cbd5e1" stroke-width="1" />
+</svg>

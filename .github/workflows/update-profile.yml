@@ -1,0 +1,71 @@
+name: Update Profile SVGs
+
+on:
+  schedule:
+    # Runs daily at 00:00 IST (18:30 UTC)
+    - cron: "30 18 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate_cards.py"
+      - ".github/config/profile-3d.json"
+      - ".github/workflows/update-profile.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-svgs
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate stats, streak & language SVGs
+        env:
+          # Add an optional read:user secret named GH_STATS_TOKEN to include private contribution counts.
+          # Private repository names are never queried or written anywhere.
+          GITHUB_TOKEN: ${{ secrets.GH_STATS_TOKEN || github.token }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python3 scripts/generate_cards.py
+
+      - name: Generate contribution snake SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/generated/snake-dark.svg?color_snake=#7aa2f7&color_dots=#161b22,#1a3352,#225588,#2ac3de,#7dcfff
+            assets/generated/snake-light.svg?color_snake=#1e3a8a&color_dots=#e2e8f0,#bae6fd,#7dd3fc,#0284c7,#1d4ed8
+        env:
+          GITHUB_TOKEN: ${{ secrets.GH_STATS_TOKEN || github.token }}
+
+      - name: Generate 3D contribution graph SVG
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GH_STATS_TOKEN || github.token }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/config/profile-3d.json
+
+      - name: Commit updated SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/ profile-3d-contrib/
+          if git diff --cached --quiet; then
+            echo "No SVG changes to commit."
+          else
+            git commit -m "chore: update profile SVGs [skip ci]"
+            git push
+          fi
