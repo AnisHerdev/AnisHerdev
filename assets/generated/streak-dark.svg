@@ -27,10 +27,10 @@
     <line x1="26" y1="1" x2="414" y2="1" stroke="url(#spec-streak-dark)" stroke-width="1.2" />
 
     <text x="30" y="37" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#f1f5f9">Streak</text>
-    <circle cx="362" cy="32" r="3.2" fill="#34d399">
+    <circle cx="362" cy="32" r="3.2" fill="#8a99b2">
       <animate attributeName="opacity" values="1;0.38;1" dur="3.0s" repeatCount="indefinite" />
     </circle>
-    <text x="371" y="36" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#34d399">active</text>
+    <text x="371" y="36" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#8a99b2">idle</text>
 
     <line x1="142" y1="62" x2="142" y2="178" stroke="#ffffff12" stroke-width="1" />
     <line x1="298" y1="62" x2="298" y2="178" stroke="#ffffff12" stroke-width="1" />
@@ -45,12 +45,12 @@
     <circle cx="220" cy="102" r="38" stroke="url(#ring-dark)" stroke-width="5.5" fill="none"
             stroke-linecap="round"
             stroke-dasharray="238.76"
-            stroke-dashoffset="66.32"
+            stroke-dashoffset="238.76"
             transform="rotate(-90 220 102)" />
-    <text x="220" y="107" text-anchor="middle" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#38bdf8">13</text>
+    <text x="220" y="107" text-anchor="middle" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#38bdf8">0</text>
     <text x="220" y="122" text-anchor="middle" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" fill="#8a99b2">days</text>
     <text x="220" y="162" text-anchor="middle" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#38bdf8">Current</text>
-    <text x="220" y="180" text-anchor="middle" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#8a99b2">Dec 16 – Dec 28, 2026</text>
+    <text x="220" y="180" text-anchor="middle" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#8a99b2">No active streak</text>
 
     <!-- Right: Longest Streak -->
     <text x="368" y="108" text-anchor="middle" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="-0.4" fill="#f1f5f9">18</text>
